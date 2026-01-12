@@ -1,0 +1,58 @@
+Stream Sockets(SOCK_STREAM) - TCP
+The TCP protocol detailed information
+https://datatracker.ietf.org/doc/html/rfc793
+
+
+Datagram Sockets(SOCK_DGRAM) - UDP
+The UDP protocol detailed information
+https://datatracker.ietf.org/doc/html/rfc768
+
+
+The IP protocol detailed information, it also details encapsulation of what gets stripped
+off and added when the packets hits the routers.
+https://datatracker.ietf.org/doc/html/rfc791
+
+Details about Address Allocation for Private Internets
+https://datatracker.ietf.org/doc/html/rfc1918
+
+Details about Unique Local IPv6 Unicast Addresses
+https://datatracker.ietf.org/doc/html/rfc4193
+
+Netmasks works by using bitwise-AND with the IP address to get the network ID.
+
+
+IANA - Internet Assigned Numbers Authority
+Service Name and Transport Protocol Port Number Registry
+https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml
+
+Byte Order - Big-Endian and Little-Endian
+The example from the site uses the following two-byte hex number: b34f
+The two sequential bytes are represented as b3 and 4f in that order.
+b3 4f
+This is called Big-Endian.
+
+Some computers like things using intel or intel-compatible processors, store
+that two byte hex in reverse. So it will be 4f then b3.
+4f b3
+This storage method is called Little-Endian
+
+Big-Endian is also called "Network Byte Order"
+Depending on the computer it can store the number in either way.
+
+The site says, I can assume the "Host Byte Order" isn't correct
+"Network Byte Order".
+
+There are two types of numbers we convert:
+Short (two bytes)
+Long (four bytes)
+
+If I want to convert a short from a "Host Byte Order" to a "Network Byte Order" the functions
+name would be as follows: htons()
+This is read as "Host to Network Short"
+
+n - Network
+h - Host
+s - Short
+l - Long
+
+The "in" at the end of the struct called "sockaddr_in" is for "internet".
